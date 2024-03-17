@@ -66,7 +66,21 @@ xiii)create a files named Dockerfile-old,Dockerfile  and create a code
 
 xiv)initated coding in cmd for Docker
 
+ ![docker image](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/5dbbcadf-211e-44b2-9d67-fd7e0571ee87)
 
+![docker image 2](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/6b3cc06f-2534-41f8-a7d4-1c9ad68131be)
+
+xv)docker login in cmd and used multistage in dockerdesktop
+
+![Screenshot (14)](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/9a75aeea-131c-467d-aa64-a938e105dde1)
+
+xvi)check whether if it is login successfully
+
+xvii)check for the updated images in cmd
+![check for updated image](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/3a333d67-df56-44e8-a904-e034df6ab2ba)
+
+xviii)Atlast push It in the docker using cmd
+![pushed](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/840b2147-8bb0-4e22-8f4d-f7940b9820ef)
 
 
 
