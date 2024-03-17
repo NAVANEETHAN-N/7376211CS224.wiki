@@ -8,12 +8,29 @@ ii) Installed google go in VS code
 iii)Installed Postman in VS code
 ![installed postman](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/8e8cb899-87dc-455e-ac97-9db512c0871f)
 
-iv) installed go-Lang in chrome
+iv) installed go-Lang using chrome
 ![installed  and download in go lang](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/11d4f285-12ac-4383-b32a-1dc7f04934bc)
+
+![step-2 go lang](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/259a8d55-424a-4ecf-a741-539deec17033)
 
 ![install](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/15409b56-6e31-4746-bac0-d1e47d1378c5)
 
-![step-2 go lang](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/259a8d55-424a-4ecf-a741-539deec17033)
+v)Installed desktop docker using Chrome
+ 
+![docker install](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/bad3a11f-781b-45d8-b8a8-85c037c39614)
+
+![docker 2](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/701e287a-d577-4749-add2-11d20ac8b22f)
+
+![docker finish](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/78ad3c6a-1aaa-4df5-bf7a-6382257beb6a)
+
+vi)Sign up in Docker 
+
+![sign up docker](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/863183e7-5f7a-49ab-859e-3a84ff032ecc)
+
+
+
+
+
 
 
 
