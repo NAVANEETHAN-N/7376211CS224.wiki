@@ -82,6 +82,16 @@ xvii)check for the updated images in cmd
 xviii)Atlast push It in the docker using cmd
 ![pushed](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/840b2147-8bb0-4e22-8f4d-f7940b9820ef)
 
+xix)updated value in Docker Desktop 
+ 
+![Screenshot (8)](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/46705960-62eb-4da9-8d8f-ab5779b0020d)
+
+xx)updated value in Docker Desktop website
+
+![Screenshot (9)](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/12816760-327b-480b-b3a6-cbf9f6720122)
+
+xxi)Pushed to code into git hub using git commands
+![git commands](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/a733725c-217f-458d-a25f-a2299c0ec003)
 
 
 
