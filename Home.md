@@ -39,9 +39,15 @@ viii)Run hello.go
 
 ![run hello go](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/f5c0d052-cab5-4160-b583-f0650201043b)
 
+ix)Has created a folder in the name of GOOGLEGO and created a folder name http-server inside GOOGLEGO and create fie named main.go 
 
+![created main go](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/ee5991e6-89b9-455a-8937-d2788c3f063f)
 
+x)I had get values from the localhost:8080 for name,dept,Rollno,hello
 
+![name in localhost ](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/1ac7449e-4d9e-4205-af09-dcfbf3998a94)
+
+![rollno in chrome local host](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/8b59dd0e-4c3a-48d7-8796-64a3095b240d)
 
 
 
