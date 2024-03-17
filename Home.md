@@ -57,6 +57,17 @@ xi)I had get value from postman
 
 ![get dept from postman](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/36d203d3-c32b-4e5c-a77a-084ca6341e27)
 
+xii)Started Docker Desktop
+xiii)create a files named Dockerfile-old,Dockerfile  and create a code
+
+![Screenshot (17)](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/dca68803-7978-4edf-87c6-62b98cbe1bdd)
+
+![Screenshot (18)](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/254a9fe3-e825-4eac-94af-f35a59ace67e)
+
+xiv)initated coding in cmd for Docker
+
+
+
 
 
 
