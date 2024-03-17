@@ -27,6 +27,18 @@ vi)Sign up in Docker
 
 ![sign up docker](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/863183e7-5f7a-49ab-859e-3a84ff032ecc)
 
+vi)Starting the Docker engine
+
+![Starting docker](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/372021f9-2eeb-4a48-975e-68dc501862ff)
+
+vii)Started coding in vs code in the name of hello.go (go lang) 
+
+![printed hi there](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/3a322f79-3b0b-48f6-aca0-0e4ba3038669)
+
+viii)Run hello.go
+
+![run hello go](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/f5c0d052-cab5-4160-b583-f0650201043b)
+
 
 
 
