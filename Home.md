@@ -49,6 +49,15 @@ x)I had get values from the localhost:8080 for name,dept,Rollno,hello
 
 ![rollno in chrome local host](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/8b59dd0e-4c3a-48d7-8796-64a3095b240d)
 
+xi)I had get value from postman 
+
+![get name in postman](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/3ec08b93-8e47-40a0-a940-ff1d6ed8b965)
+
+![get value from using postman](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/9a621107-7f38-4a8b-84db-9e193c0fd88d)
+
+![get dept from postman](https://github.com/NAVANEETHAN-N/7376211CS224/assets/160304475/36d203d3-c32b-4e5c-a77a-084ca6341e27)
+
+
 
 
 
